@@ -616,10 +616,15 @@ var Departments = map[string]Department{
 		Name:           "LK Karlsruhe",
 		ShortName:      "LK Karlsruhe",
 	},
-	"st.kreisjugendwart": {
+	"stv.kreisjugendwart1": {
 		HeadDepartment: "LK Karlsruhe",
 		Name:           "St. Kreisjugendwart",
 		ShortName:      "St. Kreisjugendwart",
+	},
+	"stv.kreisjugendwart2": {
+		HeadDepartment: "LK Karlsruhe",
+		Name:           "2. St. Kreisjugendwart",
+		ShortName:      "2. St. Kreisjugendwart",
 	},
 	"fgl.jugendforum": {
 		HeadDepartment: "LK Karlsruhe",
