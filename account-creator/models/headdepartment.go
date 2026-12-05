@@ -142,7 +142,7 @@ var Departments = map[string]Department{
 		ShortName:      "Friedrichstal",
 	},
 	"vjf-gochsheim": {
-		HeadDepartment: "Kreichtal",
+		HeadDepartment: "Kraichtal",
 		Name:           "Gochsheim",
 		ShortName:      "Gochsheim",
 	},
@@ -422,7 +422,7 @@ var Departments = map[string]Department{
 		ShortName:      "Reichenbach",
 	},
 	"vjf-rheinhausen": {
-		HeadDepartment: "Obhausen-Rheinhausen",
+		HeadDepartment: "Oberhausen-Rheinhausen",
 		Name:           "Rheinhausen",
 		ShortName:      "Rheinhausen",
 	},
@@ -607,7 +607,7 @@ var Departments = map[string]Department{
 		ShortName:      "Zaisenhausen",
 	},
 	"vjf-zeutern": {
-		HeadDepartment: "Ubstatd-Weiher",
+		HeadDepartment: "Ubstadt-Weiher",
 		Name:           "Zeutern",
 		ShortName:      "Zeutern",
 	},
@@ -616,10 +616,15 @@ var Departments = map[string]Department{
 		Name:           "LK Karlsruhe",
 		ShortName:      "LK Karlsruhe",
 	},
-	"st.kreisjugendwart": {
+	"stv.kreisjugendwart1": {
 		HeadDepartment: "LK Karlsruhe",
 		Name:           "St. Kreisjugendwart",
 		ShortName:      "St. Kreisjugendwart",
+	},
+	"stv.kreisjugendwart2": {
+		HeadDepartment: "LK Karlsruhe",
+		Name:           "2. St. Kreisjugendwart",
+		ShortName:      "2. St. Kreisjugendwart",
 	},
 	"fgl.jugendforum": {
 		HeadDepartment: "LK Karlsruhe",
